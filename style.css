@@ -1,0 +1,55 @@
+body{
+    font-family: Helvetica, sans-serif;
+    padding: 20px;
+    background-image: url(4224720.jpg);
+    background-size: cover;
+}
+
+form{
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;/*espaçamento entre campos*/
+
+}
+
+label{
+    font-weight: bold;
+    display: block; /*faz o elemento ocupar toda a largura disponível na linha*/
+    margin-top: 10px;
+}
+
+.caixa{
+    margin: 0;
+    display: flex; /*define elemento como flexível*/
+    justify-content: center; /*alinhar os elementos filhos na direção do eixo principal*/
+    align-items: center; /*alinha os elementos filhos ao longo do eixo transversal*/
+    height: 100vh; /*o elemento vai ocupar 100% da altura da janela do navegador*/
+    flex-direction: column;
+    color: white;
+}
+
+input[type="text"], input[type="email"],input[type="tel"], textarea{
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+textarea{
+    resize: vertical;
+
+}
+button{
+    margin-top: 15px;
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
